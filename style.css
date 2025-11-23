@@ -1,0 +1,83 @@
+div
+{
+color:blanchedalmond;
+    font-family:sans-serif;
+    align-items:left;
+    border-image-outset: 0dvh;
+    image-rendering: optimizeSpeed;
+}
+
+    .profile
+    {
+      float:left;
+      margin-left:300px;
+  margin-right:200px;
+      border-radius:60px;
+      border-style:solid;
+      
+    box-shadow: 4px 4px 2px white;
+      width:auto;
+      height:350px;
+
+    }
+    .edu
+    {
+      border-style:solid;
+      border-radius:100px;
+      border-color: black;
+     border-width: 5px;
+     box-shadow:8px 4px 4px purple ;
+     margin-left:40px;
+
+      
+    }
+    .exp
+    {
+      border-style:solid;
+       border-radius:400px;
+      border-color: black;
+     border-width: 5px;
+     box-shadow:8px 4px 4px purple ;
+     margin-left:80px;
+    }
+    .proj
+    {
+      border-style:solid;
+       border-radius:88px;
+      border-color: black;
+     border-width: 5px;
+     box-shadow:8px 4px 4px purple;
+     margin-left:80px;
+    }
+    .cont
+    {
+      border-style:solid;
+      border-radius: 88px;
+      border-color:black;
+      border-width:5px;
+      box-shadow: 8px 4px 4px purple;
+      margin-left:80px;
+    }
+    img:hover {
+  transform: scale(1.05);
+  transition: transform 0.3s ease-in-out;
+}
+header
+{
+  color:blanchedalmond
+  font-family:cursive;
+  font-size: xx-large;
+  text-shadow: #333  4px 4px 8px;
+  
+}
+h1
+{
+color:blanchedalmond;
+}
+
+span
+{
+
+text-transform: capitalize;
+line-height: 30px;;
+}
